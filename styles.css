@@ -1,0 +1,22 @@
+body {
+    margin: 20px;
+}
+
+.tshepo-img{
+    width: 150px;
+}
+
+.card{
+    border: dotted blue;
+    background: #d8e9f5;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.textContent{
+    display: block;
+}
